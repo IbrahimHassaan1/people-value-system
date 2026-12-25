@@ -1,0 +1,439 @@
+2026-06-14 17:50:21 | INFO     | __main__:47 — Starting People Value System
+2026-06-14 17:50:30 | INFO     | Models.detection.yolo_model:53 — Loading YOLO model from 'yolov8n.pt' on cpu
+2026-06-14 17:50:32 | INFO     | Models.detection.yolo_model:55 — YOLO model ready
+2026-06-14 17:50:32 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-14 17:50:34 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-14 17:50:34 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-14 17:50:34 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:50:34 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-14 17:50:50 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-14 17:50:52 | INFO     | __main__:84 — Frame 0 | Occupancy: 0 | Avg Value: 0.0 | FPS: 1.2
+2026-06-14 17:50:52 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: shelf_b
+2026-06-14 17:51:02 | INFO     | __main__:84 — Frame 30 | Occupancy: 1 | Avg Value: 38.5 | FPS: 3.6
+2026-06-14 17:51:12 | INFO     | __main__:84 — Frame 60 | Occupancy: 1 | Avg Value: 47.0 | FPS: 4.0
+2026-06-14 17:51:21 | INFO     | __main__:84 — Frame 90 | Occupancy: 1 | Avg Value: 51.6 | FPS: 4.0
+2026-06-14 17:51:30 | INFO     | __main__:84 — Frame 120 | Occupancy: 1 | Avg Value: 55.0 | FPS: 4.2
+2026-06-14 17:51:40 | INFO     | __main__:84 — Frame 150 | Occupancy: 1 | Avg Value: 57.6 | FPS: 3.9
+2026-06-14 17:51:47 | INFO     | pipeline.time_tracker:86 — Track #2 entered — zone: checkout
+2026-06-14 17:51:50 | INFO     | __main__:84 — Frame 180 | Occupancy: 2 | Avg Value: 49.1 | FPS: 3.3
+2026-06-14 17:52:01 | INFO     | __main__:84 — Frame 210 | Occupancy: 2 | Avg Value: 57.5 | FPS: 3.3
+2026-06-14 17:52:04 | INFO     | pipeline.time_tracker:73 — Track #2 exited — dwell: 17.2s  dominant zone: checkout
+2026-06-14 17:52:10 | INFO     | __main__:84 — Frame 240 | Occupancy: 1 | Avg Value: 63.5 | FPS: 3.4
+2026-06-14 17:52:20 | INFO     | __main__:84 — Frame 270 | Occupancy: 1 | Avg Value: 65.0 | FPS: 3.5
+2026-06-14 17:52:30 | INFO     | __main__:84 — Frame 300 | Occupancy: 1 | Avg Value: 66.3 | FPS: 3.7
+2026-06-14 17:52:39 | INFO     | __main__:84 — Frame 330 | Occupancy: 1 | Avg Value: 67.4 | FPS: 3.4
+2026-06-14 17:52:48 | INFO     | __main__:84 — Frame 360 | Occupancy: 1 | Avg Value: 68.4 | FPS: 4.0
+2026-06-14 17:52:58 | INFO     | __main__:84 — Frame 390 | Occupancy: 1 | Avg Value: 69.4 | FPS: 3.2
+2026-06-14 17:53:08 | INFO     | __main__:84 — Frame 420 | Occupancy: 1 | Avg Value: 70.3 | FPS: 3.6
+2026-06-14 17:53:17 | INFO     | __main__:84 — Frame 450 | Occupancy: 1 | Avg Value: 71.1 | FPS: 3.8
+2026-06-14 17:53:27 | INFO     | __main__:84 — Frame 480 | Occupancy: 1 | Avg Value: 71.9 | FPS: 3.7
+2026-06-14 17:53:37 | INFO     | __main__:84 — Frame 510 | Occupancy: 1 | Avg Value: 72.7 | FPS: 3.5
+2026-06-14 17:53:46 | INFO     | __main__:84 — Frame 540 | Occupancy: 1 | Avg Value: 73.4 | FPS: 3.8
+2026-06-14 17:53:56 | INFO     | __main__:84 — Frame 570 | Occupancy: 1 | Avg Value: 74.0 | FPS: 3.4
+2026-06-14 17:54:06 | INFO     | __main__:84 — Frame 600 | Occupancy: 1 | Avg Value: 74.6 | FPS: 3.9
+2026-06-14 17:54:16 | INFO     | __main__:84 — Frame 630 | Occupancy: 1 | Avg Value: 75.3 | FPS: 3.7
+2026-06-14 17:54:18 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-14 17:54:18 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 637 frames
+2026-06-14 17:54:18 | INFO     | __main__:129 — Stopping People Value System
+2026-06-14 17:54:18 | INFO     | __main__:142 — Shutdown complete
+2026-06-14 17:55:32 | INFO     | __main__:47 — Starting People Value System
+2026-06-14 17:55:40 | INFO     | Models.detection.yolo_model:53 — Loading YOLO model from 'yolov8n.pt' on cpu
+2026-06-14 17:55:40 | INFO     | Models.detection.yolo_model:55 — YOLO model ready
+2026-06-14 17:55:40 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-14 17:55:42 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-14 17:55:42 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-14 17:55:42 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:55:42 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-14 17:55:58 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-14 17:55:59 | INFO     | __main__:84 — Frame 0 | Occupancy: 0 | Avg Value: 0.0 | FPS: 1.1
+2026-06-14 17:56:00 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: shelf_a
+2026-06-14 17:56:00 | INFO     | pipeline.time_tracker:86 — Track #2 entered — zone: checkout
+2026-06-14 17:56:10 | INFO     | __main__:84 — Frame 30 | Occupancy: 2 | Avg Value: 44.2 | FPS: 3.4
+2026-06-14 17:56:20 | INFO     | __main__:84 — Frame 60 | Occupancy: 2 | Avg Value: 52.5 | FPS: 3.6
+2026-06-14 17:56:31 | INFO     | __main__:84 — Frame 90 | Occupancy: 2 | Avg Value: 57.4 | FPS: 3.0
+2026-06-14 17:56:41 | INFO     | __main__:84 — Frame 120 | Occupancy: 2 | Avg Value: 60.9 | FPS: 3.6
+2026-06-14 17:56:43 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-14 17:56:43 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 126 frames
+2026-06-14 17:56:43 | INFO     | __main__:129 — Stopping People Value System
+2026-06-14 17:56:43 | INFO     | __main__:142 — Shutdown complete
+2026-06-14 17:57:22 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-14 17:57:37 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:37 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:73 — Track #1 exited — dwell: 0.0s  dominant zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:73 — Track #1 exited — dwell: 0.0s  dominant zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #2 entered — zone: unknown
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 17:57:41 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-14 20:17:58 | INFO     | __main__:47 — Starting People Value System
+2026-06-14 20:18:22 | INFO     | Models.detection.yolo_model:53 — Loading YOLO model from 'yolov8n.pt' on cpu
+2026-06-14 20:18:23 | INFO     | Models.detection.yolo_model:55 — YOLO model ready
+2026-06-14 20:18:23 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-14 20:18:30 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-14 20:18:30 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-14 20:18:30 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-14 20:18:30 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-14 20:18:48 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-14 20:18:50 | INFO     | __main__:84 — Frame 0 | Occupancy: 0 | Avg Value: 0.0 | FPS: 0.7
+2026-06-14 20:18:52 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: shelf_b
+2026-06-14 20:19:05 | INFO     | __main__:84 — Frame 30 | Occupancy: 1 | Avg Value: 42.3 | FPS: 3.4
+2026-06-14 20:19:09 | INFO     | pipeline.time_tracker:86 — Track #3 entered — zone: checkout
+2026-06-14 20:19:11 | INFO     | pipeline.time_tracker:86 — Track #4 entered — zone: shelf_b
+2026-06-14 20:19:13 | INFO     | pipeline.time_tracker:86 — Track #5 entered — zone: checkout
+2026-06-14 20:19:14 | INFO     | pipeline.time_tracker:86 — Track #6 entered — zone: checkout
+2026-06-14 20:19:17 | INFO     | __main__:84 — Frame 60 | Occupancy: 5 | Avg Value: 34.8 | FPS: 2.9
+2026-06-14 20:19:22 | INFO     | pipeline.time_tracker:73 — Track #3 exited — dwell: 12.8s  dominant zone: unknown
+2026-06-14 20:19:24 | INFO     | pipeline.time_tracker:73 — Track #4 exited — dwell: 12.6s  dominant zone: shelf_b
+2026-06-14 20:19:28 | INFO     | __main__:84 — Frame 90 | Occupancy: 3 | Avg Value: 53.9 | FPS: 3.1
+2026-06-14 20:19:31 | INFO     | pipeline.time_tracker:73 — Track #6 exited — dwell: 16.2s  dominant zone: checkout
+2026-06-14 20:19:31 | INFO     | pipeline.time_tracker:73 — Track #5 exited — dwell: 18.2s  dominant zone: checkout
+2026-06-14 20:19:39 | INFO     | __main__:84 — Frame 120 | Occupancy: 1 | Avg Value: 57.5 | FPS: 3.3
+2026-06-14 20:19:44 | INFO     | pipeline.time_tracker:86 — Track #7 entered — zone: checkout
+2026-06-14 20:19:49 | INFO     | __main__:84 — Frame 150 | Occupancy: 2 | Avg Value: 50.5 | FPS: 3.1
+2026-06-14 20:19:53 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-14 20:19:53 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 159 frames
+2026-06-14 20:19:53 | INFO     | __main__:129 — Stopping People Value System
+2026-06-14 20:19:53 | INFO     | __main__:142 — Shutdown complete
+2026-06-15 00:07:59 | INFO     | __main__:47 — Starting People Value System
+2026-06-15 00:08:17 | INFO     | Models.detection.yolo_model:53 — Loading YOLO model from 'yolov8n.pt' on cpu
+2026-06-15 00:08:17 | INFO     | Models.detection.yolo_model:55 — YOLO model ready
+2026-06-15 00:08:17 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-15 00:08:23 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-15 00:08:23 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-15 00:08:23 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-15 00:08:23 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-15 00:08:33 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-15 00:08:35 | INFO     | __main__:84 — Frame 0 | Occupancy: 0 | Avg Value: 0.0 | FPS: 0.9
+2026-06-15 00:08:36 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: shelf_a
+2026-06-15 00:08:43 | INFO     | __main__:84 — Frame 30 | Occupancy: 1 | Avg Value: 35.1 | FPS: 5.3
+2026-06-15 00:08:50 | INFO     | __main__:84 — Frame 60 | Occupancy: 1 | Avg Value: 43.0 | FPS: 5.2
+2026-06-15 00:08:56 | INFO     | __main__:84 — Frame 90 | Occupancy: 1 | Avg Value: 47.4 | FPS: 4.8
+2026-06-15 00:09:03 | INFO     | __main__:84 — Frame 120 | Occupancy: 1 | Avg Value: 50.8 | FPS: 5.3
+2026-06-15 00:09:10 | INFO     | __main__:84 — Frame 150 | Occupancy: 1 | Avg Value: 53.6 | FPS: 5.2
+2026-06-15 00:09:17 | INFO     | __main__:84 — Frame 180 | Occupancy: 1 | Avg Value: 55.8 | FPS: 3.4
+2026-06-15 00:09:25 | INFO     | __main__:84 — Frame 210 | Occupancy: 1 | Avg Value: 57.9 | FPS: 5.3
+2026-06-15 00:09:32 | INFO     | __main__:84 — Frame 240 | Occupancy: 1 | Avg Value: 59.6 | FPS: 4.2
+2026-06-15 00:09:39 | INFO     | __main__:84 — Frame 270 | Occupancy: 1 | Avg Value: 61.0 | FPS: 5.2
+2026-06-15 00:09:46 | INFO     | __main__:84 — Frame 300 | Occupancy: 1 | Avg Value: 62.2 | FPS: 5.2
+2026-06-15 00:09:53 | INFO     | __main__:84 — Frame 330 | Occupancy: 1 | Avg Value: 63.5 | FPS: 4.8
+2026-06-15 00:10:00 | INFO     | __main__:84 — Frame 360 | Occupancy: 1 | Avg Value: 64.5 | FPS: 5.4
+2026-06-15 00:10:06 | INFO     | __main__:84 — Frame 390 | Occupancy: 1 | Avg Value: 65.4 | FPS: 8.3
+2026-06-15 00:10:13 | INFO     | __main__:84 — Frame 420 | Occupancy: 1 | Avg Value: 66.3 | FPS: 5.3
+2026-06-15 00:10:21 | INFO     | __main__:84 — Frame 450 | Occupancy: 1 | Avg Value: 67.2 | FPS: 4.3
+2026-06-15 00:10:28 | INFO     | __main__:84 — Frame 480 | Occupancy: 1 | Avg Value: 68.0 | FPS: 5.3
+2026-06-15 00:10:34 | INFO     | __main__:84 — Frame 510 | Occupancy: 1 | Avg Value: 68.7 | FPS: 5.8
+2026-06-15 00:10:41 | INFO     | __main__:84 — Frame 540 | Occupancy: 1 | Avg Value: 69.3 | FPS: 5.3
+2026-06-15 00:10:48 | INFO     | __main__:84 — Frame 570 | Occupancy: 1 | Avg Value: 70.0 | FPS: 5.8
+2026-06-15 00:10:53 | INFO     | __main__:84 — Frame 600 | Occupancy: 1 | Avg Value: 70.5 | FPS: 9.0
+2026-06-15 00:10:59 | INFO     | __main__:84 — Frame 630 | Occupancy: 1 | Avg Value: 71.0 | FPS: 5.4
+2026-06-15 00:11:04 | INFO     | __main__:84 — Frame 660 | Occupancy: 1 | Avg Value: 71.4 | FPS: 8.9
+2026-06-15 00:11:05 | INFO     | pipeline.time_tracker:73 — Track #1 exited — dwell: 149.6s  dominant zone: shelf_a
+2026-06-15 00:11:09 | INFO     | __main__:84 — Frame 690 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.0
+2026-06-15 00:11:13 | INFO     | __main__:84 — Frame 720 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:11:18 | INFO     | __main__:84 — Frame 750 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:11:22 | INFO     | __main__:84 — Frame 780 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:11:27 | INFO     | __main__:84 — Frame 810 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:11:31 | INFO     | __main__:84 — Frame 840 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.8
+2026-06-15 00:11:36 | INFO     | __main__:84 — Frame 870 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:11:40 | INFO     | __main__:84 — Frame 900 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:11:45 | INFO     | __main__:84 — Frame 930 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.8
+2026-06-15 00:11:49 | INFO     | __main__:84 — Frame 960 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:11:54 | INFO     | __main__:84 — Frame 990 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:11:58 | INFO     | pipeline.time_tracker:86 — Track #12 entered — zone: shelf_a
+2026-06-15 00:11:59 | INFO     | __main__:84 — Frame 1020 | Occupancy: 1 | Avg Value: 14.6 | FPS: 5.4
+2026-06-15 00:12:03 | INFO     | __main__:84 — Frame 1050 | Occupancy: 1 | Avg Value: 31.4 | FPS: 8.9
+2026-06-15 00:12:04 | INFO     | pipeline.time_tracker:73 — Track #12 exited — dwell: 5.5s  dominant zone: shelf_a
+2026-06-15 00:12:08 | INFO     | __main__:84 — Frame 1080 | Occupancy: 0 | Avg Value: 0.0 | FPS: 7.8
+2026-06-15 00:12:12 | INFO     | __main__:84 — Frame 1110 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.2
+2026-06-15 00:12:17 | INFO     | __main__:84 — Frame 1140 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.3
+2026-06-15 00:12:18 | INFO     | pipeline.time_tracker:86 — Track #15 entered — zone: unknown
+2026-06-15 00:12:20 | INFO     | pipeline.time_tracker:86 — Track #17 entered — zone: unknown
+2026-06-15 00:12:22 | INFO     | __main__:84 — Frame 1170 | Occupancy: 2 | Avg Value: 27.8 | FPS: 8.1
+2026-06-15 00:12:24 | INFO     | pipeline.time_tracker:73 — Track #15 exited — dwell: 6.0s  dominant zone: unknown
+2026-06-15 00:12:28 | INFO     | __main__:84 — Frame 1200 | Occupancy: 1 | Avg Value: 36.4 | FPS: 5.4
+2026-06-15 00:12:33 | INFO     | __main__:84 — Frame 1230 | Occupancy: 1 | Avg Value: 42.6 | FPS: 9.1
+2026-06-15 00:12:39 | INFO     | __main__:84 — Frame 1260 | Occupancy: 1 | Avg Value: 47.0 | FPS: 7.8
+2026-06-15 00:12:45 | INFO     | __main__:84 — Frame 1290 | Occupancy: 1 | Avg Value: 50.0 | FPS: 5.5
+2026-06-15 00:12:52 | INFO     | __main__:84 — Frame 1320 | Occupancy: 1 | Avg Value: 52.8 | FPS: 5.8
+2026-06-15 00:12:57 | INFO     | __main__:84 — Frame 1350 | Occupancy: 1 | Avg Value: 54.8 | FPS: 8.8
+2026-06-15 00:13:01 | INFO     | pipeline.time_tracker:73 — Track #17 exited — dwell: 41.1s  dominant zone: unknown
+2026-06-15 00:13:02 | INFO     | __main__:84 — Frame 1380 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.8
+2026-06-15 00:13:07 | INFO     | __main__:84 — Frame 1410 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.3
+2026-06-15 00:13:11 | INFO     | __main__:84 — Frame 1440 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.6
+2026-06-15 00:13:16 | INFO     | __main__:84 — Frame 1470 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:13:21 | INFO     | __main__:84 — Frame 1500 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:13:25 | INFO     | __main__:84 — Frame 1530 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:13:30 | INFO     | __main__:84 — Frame 1560 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:13:34 | INFO     | __main__:84 — Frame 1590 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.3
+2026-06-15 00:13:39 | INFO     | __main__:84 — Frame 1620 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:13:43 | INFO     | __main__:84 — Frame 1650 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.8
+2026-06-15 00:13:48 | INFO     | __main__:84 — Frame 1680 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:13:53 | INFO     | __main__:84 — Frame 1710 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.6
+2026-06-15 00:13:57 | INFO     | __main__:84 — Frame 1740 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:14:01 | INFO     | __main__:84 — Frame 1770 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:14:06 | INFO     | __main__:84 — Frame 1800 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.5
+2026-06-15 00:14:10 | INFO     | __main__:84 — Frame 1830 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:14:15 | INFO     | __main__:84 — Frame 1860 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:14:19 | INFO     | __main__:84 — Frame 1890 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:14:24 | INFO     | __main__:84 — Frame 1920 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:14:28 | INFO     | __main__:84 — Frame 1950 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:14:33 | INFO     | __main__:84 — Frame 1980 | Occupancy: 0 | Avg Value: 0.0 | FPS: 12.5
+2026-06-15 00:14:37 | INFO     | __main__:84 — Frame 2010 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.3
+2026-06-15 00:14:41 | INFO     | __main__:84 — Frame 2040 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:14:46 | INFO     | __main__:84 — Frame 2070 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:14:50 | INFO     | __main__:84 — Frame 2100 | Occupancy: 0 | Avg Value: 0.0 | FPS: 7.1
+2026-06-15 00:14:55 | INFO     | __main__:84 — Frame 2130 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:14:59 | INFO     | __main__:84 — Frame 2160 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:15:04 | INFO     | __main__:84 — Frame 2190 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:15:08 | INFO     | __main__:84 — Frame 2220 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:15:12 | INFO     | __main__:84 — Frame 2250 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.3
+2026-06-15 00:15:17 | INFO     | __main__:84 — Frame 2280 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:15:21 | INFO     | __main__:84 — Frame 2310 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:15:26 | INFO     | __main__:84 — Frame 2340 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.6
+2026-06-15 00:15:31 | INFO     | __main__:84 — Frame 2370 | Occupancy: 0 | Avg Value: 0.0 | FPS: 6.6
+2026-06-15 00:15:36 | INFO     | __main__:84 — Frame 2400 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:15:40 | INFO     | __main__:84 — Frame 2430 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:15:44 | INFO     | __main__:84 — Frame 2460 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:15:49 | INFO     | __main__:84 — Frame 2490 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.6
+2026-06-15 00:15:53 | INFO     | __main__:84 — Frame 2520 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:15:58 | INFO     | __main__:84 — Frame 2550 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.1
+2026-06-15 00:16:02 | INFO     | __main__:84 — Frame 2580 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:16:07 | INFO     | __main__:84 — Frame 2610 | Occupancy: 0 | Avg Value: 0.0 | FPS: 13.5
+2026-06-15 00:16:11 | INFO     | __main__:84 — Frame 2640 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:16:15 | INFO     | __main__:84 — Frame 2670 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:16:20 | INFO     | __main__:84 — Frame 2700 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.7
+2026-06-15 00:16:24 | INFO     | __main__:84 — Frame 2730 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:16:29 | INFO     | __main__:84 — Frame 2760 | Occupancy: 0 | Avg Value: 0.0 | FPS: 8.9
+2026-06-15 00:16:33 | INFO     | __main__:84 — Frame 2790 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.2
+2026-06-15 00:16:37 | INFO     | __main__:84 — Frame 2820 | Occupancy: 0 | Avg Value: 0.0 | FPS: 13.3
+2026-06-15 00:16:41 | INFO     | pipeline.time_tracker:86 — Track #18 entered — zone: shelf_b
+2026-06-15 00:16:42 | INFO     | __main__:84 — Frame 2850 | Occupancy: 1 | Avg Value: 18.5 | FPS: 9.1
+2026-06-15 00:16:48 | INFO     | __main__:84 — Frame 2880 | Occupancy: 1 | Avg Value: 34.7 | FPS: 5.0
+2026-06-15 00:16:54 | INFO     | __main__:84 — Frame 2910 | Occupancy: 1 | Avg Value: 42.2 | FPS: 4.7
+2026-06-15 00:17:00 | INFO     | __main__:84 — Frame 2940 | Occupancy: 1 | Avg Value: 46.7 | FPS: 5.2
+2026-06-15 00:17:05 | INFO     | __main__:84 — Frame 2970 | Occupancy: 1 | Avg Value: 49.3 | FPS: 9.0
+2026-06-15 00:17:06 | INFO     | pipeline.time_tracker:73 — Track #18 exited — dwell: 24.6s  dominant zone: shelf_a
+2026-06-15 00:17:09 | INFO     | __main__:84 — Frame 3000 | Occupancy: 0 | Avg Value: 0.0 | FPS: 9.0
+2026-06-15 00:17:12 | INFO     | pipeline.time_tracker:86 — Track #21 entered — zone: shelf_a
+2026-06-15 00:17:15 | INFO     | __main__:84 — Frame 3030 | Occupancy: 1 | Avg Value: 24.8 | FPS: 7.6
+2026-06-15 00:17:21 | INFO     | __main__:84 — Frame 3060 | Occupancy: 1 | Avg Value: 37.8 | FPS: 5.5
+2026-06-15 00:17:27 | INFO     | __main__:84 — Frame 3090 | Occupancy: 1 | Avg Value: 44.0 | FPS: 5.2
+2026-06-15 00:17:34 | INFO     | __main__:84 — Frame 3120 | Occupancy: 1 | Avg Value: 48.4 | FPS: 5.2
+2026-06-15 00:17:40 | INFO     | __main__:84 — Frame 3150 | Occupancy: 1 | Avg Value: 51.3 | FPS: 5.3
+2026-06-15 00:17:47 | INFO     | __main__:84 — Frame 3180 | Occupancy: 1 | Avg Value: 53.8 | FPS: 8.0
+2026-06-15 00:17:54 | INFO     | __main__:84 — Frame 3210 | Occupancy: 1 | Avg Value: 56.0 | FPS: 4.2
+2026-06-15 00:18:01 | INFO     | __main__:84 — Frame 3240 | Occupancy: 1 | Avg Value: 57.9 | FPS: 5.4
+2026-06-15 00:18:07 | INFO     | __main__:84 — Frame 3270 | Occupancy: 1 | Avg Value: 59.4 | FPS: 5.4
+2026-06-15 00:18:14 | INFO     | __main__:84 — Frame 3300 | Occupancy: 1 | Avg Value: 60.8 | FPS: 5.3
+2026-06-15 00:18:20 | INFO     | __main__:84 — Frame 3330 | Occupancy: 1 | Avg Value: 61.9 | FPS: 5.6
+2026-06-15 00:18:27 | INFO     | __main__:84 — Frame 3360 | Occupancy: 1 | Avg Value: 63.1 | FPS: 8.1
+2026-06-15 00:18:33 | INFO     | __main__:84 — Frame 3390 | Occupancy: 1 | Avg Value: 64.1 | FPS: 5.5
+2026-06-15 00:18:40 | INFO     | __main__:84 — Frame 3420 | Occupancy: 1 | Avg Value: 65.1 | FPS: 5.5
+2026-06-15 00:18:47 | INFO     | __main__:84 — Frame 3450 | Occupancy: 1 | Avg Value: 65.9 | FPS: 5.6
+2026-06-15 00:18:53 | INFO     | __main__:84 — Frame 3480 | Occupancy: 1 | Avg Value: 66.7 | FPS: 5.3
+2026-06-15 00:18:59 | INFO     | __main__:84 — Frame 3510 | Occupancy: 1 | Avg Value: 67.4 | FPS: 5.3
+2026-06-15 00:19:06 | INFO     | __main__:84 — Frame 3540 | Occupancy: 1 | Avg Value: 68.2 | FPS: 6.2
+2026-06-15 00:19:13 | INFO     | __main__:84 — Frame 3570 | Occupancy: 1 | Avg Value: 68.9 | FPS: 5.3
+2026-06-15 00:19:19 | INFO     | __main__:84 — Frame 3600 | Occupancy: 1 | Avg Value: 69.5 | FPS: 7.2
+2026-06-15 00:19:26 | INFO     | __main__:84 — Frame 3630 | Occupancy: 1 | Avg Value: 70.1 | FPS: 5.3
+2026-06-15 00:19:32 | INFO     | __main__:84 — Frame 3660 | Occupancy: 1 | Avg Value: 70.6 | FPS: 5.4
+2026-06-15 00:19:38 | INFO     | __main__:84 — Frame 3690 | Occupancy: 1 | Avg Value: 71.2 | FPS: 7.7
+2026-06-15 00:19:45 | INFO     | __main__:84 — Frame 3720 | Occupancy: 1 | Avg Value: 71.7 | FPS: 5.3
+2026-06-15 00:19:52 | INFO     | __main__:84 — Frame 3750 | Occupancy: 1 | Avg Value: 72.3 | FPS: 8.1
+2026-06-15 00:19:58 | INFO     | __main__:84 — Frame 3780 | Occupancy: 1 | Avg Value: 72.8 | FPS: 5.7
+2026-06-15 00:20:05 | INFO     | __main__:84 — Frame 3810 | Occupancy: 1 | Avg Value: 73.2 | FPS: 7.0
+2026-06-15 00:20:12 | INFO     | __main__:84 — Frame 3840 | Occupancy: 1 | Avg Value: 73.7 | FPS: 5.2
+2026-06-15 00:20:18 | INFO     | __main__:84 — Frame 3870 | Occupancy: 1 | Avg Value: 74.1 | FPS: 5.4
+2026-06-15 00:20:25 | INFO     | __main__:84 — Frame 3900 | Occupancy: 1 | Avg Value: 74.6 | FPS: 5.2
+2026-06-15 00:20:31 | INFO     | __main__:84 — Frame 3930 | Occupancy: 1 | Avg Value: 75.0 | FPS: 5.1
+2026-06-15 00:20:38 | INFO     | __main__:84 — Frame 3960 | Occupancy: 1 | Avg Value: 75.4 | FPS: 8.8
+2026-06-15 00:20:43 | INFO     | __main__:84 — Frame 3990 | Occupancy: 1 | Avg Value: 75.7 | FPS: 9.4
+2026-06-15 00:20:49 | INFO     | __main__:84 — Frame 4020 | Occupancy: 1 | Avg Value: 76.0 | FPS: 5.4
+2026-06-15 00:20:55 | INFO     | __main__:84 — Frame 4050 | Occupancy: 1 | Avg Value: 76.4 | FPS: 5.5
+2026-06-15 00:21:02 | INFO     | __main__:84 — Frame 4080 | Occupancy: 1 | Avg Value: 76.7 | FPS: 5.4
+2026-06-15 00:21:08 | INFO     | __main__:84 — Frame 4110 | Occupancy: 1 | Avg Value: 77.0 | FPS: 5.3
+2026-06-15 00:21:15 | INFO     | __main__:84 — Frame 4140 | Occupancy: 1 | Avg Value: 77.4 | FPS: 5.6
+2026-06-15 00:21:21 | INFO     | __main__:84 — Frame 4170 | Occupancy: 1 | Avg Value: 77.7 | FPS: 5.3
+2026-06-15 00:21:27 | INFO     | __main__:84 — Frame 4200 | Occupancy: 1 | Avg Value: 78.0 | FPS: 5.0
+2026-06-15 00:21:33 | INFO     | __main__:84 — Frame 4230 | Occupancy: 1 | Avg Value: 78.3 | FPS: 5.3
+2026-06-15 00:21:41 | INFO     | __main__:84 — Frame 4260 | Occupancy: 1 | Avg Value: 78.6 | FPS: 3.4
+2026-06-15 00:21:49 | INFO     | __main__:84 — Frame 4290 | Occupancy: 1 | Avg Value: 79.0 | FPS: 5.2
+2026-06-15 00:21:55 | INFO     | __main__:84 — Frame 4320 | Occupancy: 1 | Avg Value: 79.3 | FPS: 5.4
+2026-06-15 00:22:01 | INFO     | __main__:84 — Frame 4350 | Occupancy: 1 | Avg Value: 79.6 | FPS: 5.3
+2026-06-15 00:22:08 | INFO     | __main__:84 — Frame 4380 | Occupancy: 1 | Avg Value: 79.8 | FPS: 5.2
+2026-06-15 00:22:15 | INFO     | __main__:84 — Frame 4410 | Occupancy: 1 | Avg Value: 80.0 | FPS: 4.7
+2026-06-15 00:22:21 | INFO     | __main__:84 — Frame 4440 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.4
+2026-06-15 00:22:28 | INFO     | __main__:84 — Frame 4470 | Occupancy: 1 | Avg Value: 80.0 | FPS: 8.3
+2026-06-15 00:22:34 | INFO     | __main__:84 — Frame 4500 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.1
+2026-06-15 00:22:42 | INFO     | __main__:84 — Frame 4530 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.0
+2026-06-15 00:22:48 | INFO     | __main__:84 — Frame 4560 | Occupancy: 1 | Avg Value: 80.0 | FPS: 4.7
+2026-06-15 00:22:55 | INFO     | __main__:84 — Frame 4590 | Occupancy: 1 | Avg Value: 80.0 | FPS: 8.4
+2026-06-15 00:23:01 | INFO     | __main__:84 — Frame 4620 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.5
+2026-06-15 00:23:07 | INFO     | __main__:84 — Frame 4650 | Occupancy: 1 | Avg Value: 80.0 | FPS: 8.0
+2026-06-15 00:23:14 | INFO     | __main__:84 — Frame 4680 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.3
+2026-06-15 00:23:20 | INFO     | __main__:84 — Frame 4710 | Occupancy: 1 | Avg Value: 80.0 | FPS: 7.5
+2026-06-15 00:23:27 | INFO     | __main__:84 — Frame 4740 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.3
+2026-06-15 00:23:33 | INFO     | __main__:84 — Frame 4770 | Occupancy: 1 | Avg Value: 80.0 | FPS: 5.3
+2026-06-15 00:23:35 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-15 00:23:35 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 4776 frames
+2026-06-15 00:23:35 | INFO     | __main__:129 — Stopping People Value System
+2026-06-15 00:23:35 | INFO     | __main__:142 — Shutdown complete
+2026-06-15 21:12:36 | INFO     | __main__:47 — Starting People Value System
+2026-06-15 21:12:45 | INFO     | Models.detection.yolo_model:53 — Loading YOLO model from 'yolov8n.pt' on cpu
+2026-06-15 21:12:45 | INFO     | Models.detection.yolo_model:55 — YOLO model ready
+2026-06-15 21:12:45 | INFO     | pipeline.detector:22 — Detector stage ready
+2026-06-15 21:12:46 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-15 21:12:46 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-15 21:12:46 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-15 21:12:46 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-15 21:13:00 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-15 21:13:02 | INFO     | __main__:84 — Frame 0 | Occupancy: 0 | Avg Value: 0.0 | FPS: 1.7
+2026-06-15 21:13:02 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: shelf_b
+2026-06-15 21:13:02 | INFO     | pipeline.time_tracker:86 — Track #2 entered — zone: checkout
+2026-06-15 21:13:10 | INFO     | __main__:84 — Frame 30 | Occupancy: 2 | Avg Value: 41.8 | FPS: 4.7
+2026-06-15 21:13:18 | INFO     | __main__:84 — Frame 60 | Occupancy: 2 | Avg Value: 49.5 | FPS: 4.7
+2026-06-15 21:13:26 | INFO     | __main__:84 — Frame 90 | Occupancy: 2 | Avg Value: 54.1 | FPS: 4.6
+2026-06-15 21:13:33 | INFO     | __main__:84 — Frame 120 | Occupancy: 2 | Avg Value: 57.5 | FPS: 4.7
+2026-06-15 21:13:41 | INFO     | __main__:84 — Frame 150 | Occupancy: 2 | Avg Value: 60.2 | FPS: 4.9
+2026-06-15 21:13:49 | INFO     | __main__:84 — Frame 180 | Occupancy: 2 | Avg Value: 57.2 | FPS: 4.2
+2026-06-15 21:13:57 | INFO     | __main__:84 — Frame 210 | Occupancy: 2 | Avg Value: 64.2 | FPS: 4.6
+2026-06-15 21:14:04 | INFO     | __main__:84 — Frame 240 | Occupancy: 2 | Avg Value: 65.8 | FPS: 4.6
+2026-06-15 21:14:11 | INFO     | __main__:84 — Frame 270 | Occupancy: 2 | Avg Value: 67.1 | FPS: 4.3
+2026-06-15 21:14:18 | INFO     | __main__:84 — Frame 300 | Occupancy: 2 | Avg Value: 68.1 | FPS: 4.6
+2026-06-15 21:14:24 | INFO     | __main__:84 — Frame 330 | Occupancy: 2 | Avg Value: 69.1 | FPS: 5.7
+2026-06-15 21:14:28 | INFO     | pipeline.time_tracker:73 — Track #2 exited — dwell: 85.3s  dominant zone: checkout
+2026-06-15 21:14:29 | INFO     | __main__:84 — Frame 360 | Occupancy: 1 | Avg Value: 64.8 | FPS: 7.2
+2026-06-15 21:14:32 | INFO     | pipeline.time_tracker:86 — Track #5 entered — zone: unknown
+2026-06-15 21:14:35 | INFO     | __main__:84 — Frame 390 | Occupancy: 2 | Avg Value: 49.6 | FPS: 5.7
+2026-06-15 21:14:41 | INFO     | __main__:84 — Frame 420 | Occupancy: 2 | Avg Value: 56.8 | FPS: 5.8
+2026-06-15 21:14:47 | INFO     | __main__:84 — Frame 450 | Occupancy: 2 | Avg Value: 60.5 | FPS: 5.9
+2026-06-15 21:14:53 | INFO     | __main__:84 — Frame 480 | Occupancy: 2 | Avg Value: 62.8 | FPS: 5.9
+2026-06-15 21:14:59 | INFO     | __main__:84 — Frame 510 | Occupancy: 2 | Avg Value: 64.7 | FPS: 5.6
+2026-06-15 21:15:05 | INFO     | __main__:84 — Frame 540 | Occupancy: 2 | Avg Value: 66.2 | FPS: 5.8
+2026-06-15 21:15:12 | INFO     | __main__:84 — Frame 570 | Occupancy: 2 | Avg Value: 67.5 | FPS: 5.8
+2026-06-15 21:15:18 | INFO     | __main__:84 — Frame 600 | Occupancy: 2 | Avg Value: 68.7 | FPS: 5.7
+2026-06-15 21:15:24 | INFO     | __main__:84 — Frame 630 | Occupancy: 2 | Avg Value: 69.7 | FPS: 5.5
+2026-06-15 21:15:30 | INFO     | __main__:84 — Frame 660 | Occupancy: 2 | Avg Value: 70.6 | FPS: 5.9
+2026-06-15 21:15:37 | INFO     | __main__:84 — Frame 690 | Occupancy: 2 | Avg Value: 71.6 | FPS: 4.7
+2026-06-15 21:15:44 | INFO     | __main__:84 — Frame 720 | Occupancy: 2 | Avg Value: 72.5 | FPS: 4.7
+2026-06-15 21:15:52 | INFO     | __main__:84 — Frame 750 | Occupancy: 2 | Avg Value: 73.4 | FPS: 4.7
+2026-06-15 21:16:00 | INFO     | __main__:84 — Frame 780 | Occupancy: 2 | Avg Value: 74.2 | FPS: 4.7
+2026-06-15 21:16:06 | INFO     | pipeline.time_tracker:86 — Track #6 entered — zone: checkout
+2026-06-15 21:16:07 | INFO     | __main__:84 — Frame 810 | Occupancy: 3 | Avg Value: 60.2 | FPS: 4.5
+2026-06-15 21:16:22 | INFO     | __main__:84 — Frame 840 | Occupancy: 3 | Avg Value: 69.2 | FPS: 4.0
+2026-06-15 21:16:26 | INFO     | pipeline.time_tracker:73 — Track #6 exited — dwell: 19.7s  dominant zone: checkout
+2026-06-15 21:16:27 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-15 21:16:27 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 859 frames
+2026-06-15 21:16:27 | INFO     | __main__:129 — Stopping People Value System
+2026-06-15 21:16:27 | INFO     | __main__:142 — Shutdown complete
+2026-06-15 22:09:10 | INFO     | __main__:47 — Starting People Value System
+2026-06-15 22:09:10 | INFO     | pipeline.detector:23 — Initializing detector with mode: hybrid
+2026-06-15 22:09:10 | INFO     | Models.detection.yolo_model:130 — Detection mode: hybrid
+2026-06-15 22:09:19 | ERROR    | __main__:197 — Fatal error: '_Namespace' object has no attribute 'model_path'
+2026-06-15 22:21:35 | INFO     | __main__:47 — Starting People Value System
+2026-06-15 22:21:35 | INFO     | pipeline.detector:23 — Initializing detector with mode: hybrid
+2026-06-15 22:21:35 | INFO     | Models.detection.yolo_model:130 — Detection mode: hybrid
+2026-06-15 22:21:44 | ERROR    | __main__:197 — Fatal error: '_Namespace' object has no attribute 'model_path'
+2026-06-15 22:23:19 | INFO     | __main__:47 — Starting People Value System
+2026-06-15 22:23:19 | INFO     | pipeline.detector:23 — Initializing detector with mode: hybrid
+2026-06-15 22:23:19 | INFO     | Models.detection.yolo_model:130 — Detection mode: hybrid
+2026-06-15 22:23:32 | ERROR    | __main__:197 — Fatal error: '_Namespace' object has no attribute 'model_path'
+2026-06-16 19:17:25 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 19:17:26 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 20:17:33 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:73 — Track #1 exited — dwell: 0.0s  dominant zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:73 — Track #1 exited — dwell: 0.0s  dominant zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #2 entered — zone: unknown
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-16 20:26:29 | INFO     | pipeline.time_tracker:86 — Track #1 entered — zone: unknown
+2026-06-16 20:27:50 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 20:30:49 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 20:30:52 | ERROR    | __main__:533 — Error running pipeline: cannot import name 'HybridModel' from 'Models.detection.hybrid_model' (D:\People value system\Models\detection\hybrid_model.py)
+2026-06-16 20:48:12 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-16 20:48:21 | ERROR    | __main__:533 — Error running pipeline: cannot import name 'HybridModel' from 'Models.detection.hybrid_model' (D:\People value system\Models\detection\hybrid_model.py)
+2026-06-17 19:50:35 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 19:50:42 | ERROR    | __main__:533 — Error running pipeline: cannot import name 'HybridModel' from 'Models.detection.hybrid_model' (D:\People value system\Models\detection\hybrid_model.py)
+2026-06-17 19:52:22 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 19:52:24 | ERROR    | __main__:533 — Error running pipeline: cannot import name 'Detection' from 'Models.detection.hybrid_model' (D:\People value system\Models\detection\hybrid_model.py)
+2026-06-17 20:39:51 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 20:39:53 | ERROR    | __main__:533 — Error running pipeline: No module named 'yolo_model'
+2026-06-17 20:40:46 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 20:40:48 | ERROR    | __main__:533 — Error running pipeline: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-17 20:56:05 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 20:56:07 | ERROR    | __main__:533 — Error running pipeline: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-17 22:52:29 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-17 22:52:49 | INFO     | Models.detection.hybrid_model:88 — TemporalTransformer initialized: d_model=512, layers=3
+2026-06-17 22:52:49 | INFO     | Models.detection.hybrid_model:255 — HybridPersonValueModel initialized with mobilenet_v3_small backbone
+2026-06-17 22:52:49 | INFO     | pipeline.detector:44 — Detector stage ready
+2026-06-17 22:52:56 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-17 22:52:56 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-17 22:52:56 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-17 22:52:56 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-17 22:52:56 | INFO     | __main__:61 — Using rule-based value model
+2026-06-17 22:52:56 | INFO     | __main__:168 — EnhancedPipeline initialized with rule model
+2026-06-17 22:52:56 | INFO     | __main__:356 — Using model: rule
+2026-06-17 22:52:56 | INFO     | __main__:403 — Starting pipeline — source: 0  display: True  model: rule
+2026-06-17 22:52:56 | INFO     | database.db_client:36 — DB engine created: sqlite+aiosqlite:///data/pvs.db
+2026-06-17 22:52:58 | INFO     | database.db_client:69 — Database tables ensured
+2026-06-17 22:53:16 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-17 22:53:17 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-17 22:53:17 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 0 frames
+2026-06-17 22:53:20 | INFO     | __main__:414 — Dashboard chart saved to data/logs/dashboard.png
+2026-06-17 22:53:20 | ERROR    | __main__:533 — Error running pipeline: 'HybridPersonValueModel' object has no attribute 'detect'
+2026-06-21 18:46:58 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-21 18:47:15 | INFO     | Models.detection.hybrid_model:88 — TemporalTransformer initialized: d_model=512, layers=3
+2026-06-21 18:47:15 | INFO     | Models.detection.hybrid_model:255 — HybridPersonValueModel initialized with mobilenet_v3_small backbone
+2026-06-21 18:47:15 | INFO     | pipeline.detector:44 — Detector stage ready
+2026-06-21 18:47:25 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-21 18:47:25 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-21 18:47:25 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-21 18:47:25 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-21 18:47:25 | INFO     | __main__:61 — Using rule-based value model
+2026-06-21 18:47:25 | INFO     | __main__:168 — EnhancedPipeline initialized with rule model
+2026-06-21 18:47:25 | INFO     | __main__:356 — Using model: rule
+2026-06-21 18:47:25 | INFO     | __main__:403 — Starting pipeline — source: 0  display: True  model: rule
+2026-06-21 18:47:26 | INFO     | database.db_client:36 — DB engine created: sqlite+aiosqlite:///data/pvs.db
+2026-06-21 18:47:26 | INFO     | database.db_client:69 — Database tables ensured
+2026-06-21 18:47:40 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-21 18:47:41 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-21 18:47:41 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 0 frames
+2026-06-21 18:47:43 | INFO     | __main__:414 — Dashboard chart saved to data/logs/dashboard.png
+2026-06-21 18:47:43 | ERROR    | __main__:533 — Error running pipeline: 'HybridPersonValueModel' object has no attribute 'detect'
+2026-06-21 18:50:40 | INFO     | pipeline.detector:24 — Initializing detector with mode: hybrid
+2026-06-21 18:50:50 | INFO     | Models.detection.hybrid_model:88 — TemporalTransformer initialized: d_model=512, layers=3
+2026-06-21 18:50:50 | INFO     | Models.detection.hybrid_model:255 — HybridPersonValueModel initialized with mobilenet_v3_small backbone
+2026-06-21 18:50:50 | INFO     | pipeline.detector:44 — Detector stage ready
+2026-06-21 18:50:52 | INFO     | Models.tracking.tracker:56 — DeepSORT tracker initialised
+2026-06-21 18:50:52 | INFO     | pipeline.tracker:23 — Tracker stage ready
+2026-06-21 18:50:52 | INFO     | pipeline.time_tracker:53 — TimeTracker ready.  Zones: ['entrance', 'checkout', 'shelf_a', 'shelf_b']
+2026-06-21 18:50:52 | INFO     | pipeline.pipeline:88 — Pipeline initialised
+2026-06-21 18:50:52 | INFO     | __main__:61 — Using rule-based value model
+2026-06-21 18:50:52 | INFO     | __main__:168 — EnhancedPipeline initialized with rule model
+2026-06-21 18:50:52 | INFO     | __main__:356 — Using model: rule
+2026-06-21 18:50:52 | INFO     | __main__:403 — Starting pipeline — source: 0  display: True  model: rule
+2026-06-21 18:50:52 | INFO     | database.db_client:36 — DB engine created: sqlite+aiosqlite:///data/pvs.db
+2026-06-21 18:50:52 | INFO     | database.db_client:69 — Database tables ensured
+2026-06-21 18:51:07 | INFO     | pipeline.video_stream:83 — Video source opened: 0  (1280×720)
+2026-06-21 18:51:08 | INFO     | pipeline.video_stream:95 — Video source released
+2026-06-21 18:51:08 | INFO     | pipeline.pipeline:192 — Pipeline stopped after 0 frames
+2026-06-21 18:51:10 | INFO     | __main__:414 — Dashboard chart saved to data/logs/dashboard.png
+2026-06-21 18:51:10 | ERROR    | __main__:533 — Error running pipeline: 'HybridPersonValueModel' object has no attribute 'detect'

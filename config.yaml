@@ -1,0 +1,73 @@
+# People Value System Configuration
+
+# Camera settings
+camera:
+  source: 0
+  width: 1280
+  height: 720
+  fps: 30
+
+# Detection model settings
+detection:
+  mode: hybrid                 # "yolo" | "cnn" | "hybrid"
+
+  # YOLO settings
+  yolo_model_path: yolov8n.pt
+  iou_threshold: 0.45
+
+  # CNN settings (MobileNet-SSD)
+  cnn_model_path: models/mobilenet_iter_73000.caffemodel
+  proto_path: models/deploy.prototxt
+
+  # Shared
+  confidence_threshold: 0.5
+  device: cpu
+  classes: [0]                 # person
+
+  # Hybrid behavior
+  fallback_to_cnn: true        # if YOLO fails
+  merge_detections: false      # if true → combine YOLO + CNN
+
+# Tracking settings
+tracking:
+  max_age: 30
+  n_init: 3
+  max_cosine_distance: 0.3
+  nn_budget: 100
+
+# Zone definitions
+zones:
+  entrance: [0, 300, 200, 600]
+  checkout: [900, 400, 1280, 720]
+  shelf_a: [300, 200, 600, 500]
+  shelf_b: [600, 200, 900, 500]
+
+# Value scoring weights
+value:
+  low_threshold: 30
+  mid_threshold: 120
+  high_threshold: 300
+  weight_dwell: 0.70
+  weight_zone: 0.20
+  weight_return: 0.10
+
+  zone_multipliers:
+    entrance: 0.5
+    shelf_a: 1.0
+    shelf_b: 1.0
+    checkout: 2.0
+
+# Database settings
+database:
+  url: sqlite+aiosqlite:///data/pvs.db
+
+# API server settings
+api:
+  host: 127.0.0.1
+  port: 8000
+
+# Logging settings
+logging:
+  level: INFO
+  file: data/logs/pvs.log
+  rotation: 10 MB
